@@ -1,0 +1,10 @@
+
+*.csv
+
+*.docx
+*.pptx
+*.pdf
+*xlsx
+
+__pycache__/
+.ipynb_checkpoints/
